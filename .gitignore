@@ -1,0 +1,9 @@
+*.php
+*.log
+*.pl
+data_file_remain_*.txt
+*_remain.sh
+/example
+/logs
+env/
+

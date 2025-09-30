@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "prettier": "^2.8.8",
+    "sql-formatter": "^12.2.0"
+  }
+}

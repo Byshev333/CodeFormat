@@ -1,0 +1,16 @@
+package eu.cloudscaleproject.env.analyser.views;
+
+import eu.cloudscaleproject.env.analyser.editors.IntroComposite;
+import javax.annotation.PostConstruct;
+import org.eclipse.swt.SWT;
+import org.eclipse.swt.widgets.Composite;
+
+public class IntroView {
+
+  @PostConstruct
+  public void postConstruct(Composite parent) {
+    IntroComposite introView = new IntroComposite(parent, SWT.NONE);
+    introView.layout();
+    introView.redraw();
+  }
+}
